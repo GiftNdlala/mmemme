@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+
+  /* Theme-aware CSS variables */
+  :root {
+    --bg-primary: theme('colors.light.bg');
+    --bg-surface: theme('colors.light.surface');
+    --text-primary: theme('colors.light.text');
+    --text-secondary: theme('colors.light.textSecondary');
+    --border-color: theme('colors.light.border');
+    --card-bg: theme('colors.light.card');
+  }
+
+  .dark {
+    --bg-primary: theme('colors.dark.bg');
+    --bg-surface: theme('colors.dark.surface');
+    --text-primary: theme('colors.dark.text');
+    --text-secondary: theme('colors.dark.textSecondary');
+    --border-color: theme('colors.dark.border');
+    --card-bg: theme('colors.dark.card');
+  }
+
+body {
+    @apply bg-light-bg dark:bg-dark-bg text-light-text dark:text-dark-text transition-colors duration-300;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-600 hover:bg-primary-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-secondary-600 hover:bg-secondary-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-outline {
+    @apply border-2 border-primary-600 text-primary-600 hover:bg-primary-600 hover:text-white font-medium py-2 px-4 rounded-lg transition-all duration-200;
+  }
+  
+  .card {
+    @apply bg-light-card dark:bg-dark-card border border-light-border dark:border-dark-border rounded-xl shadow-lg hover:shadow-xl transition-all duration-300;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 bg-light-card dark:bg-dark-card border border-light-border dark:border-dark-border text-light-text dark:text-dark-text placeholder-light-textSecondary dark:placeholder-dark-textSecondary rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-200;
+  }
+  
+  .product-card {
+    @apply bg-light-card dark:bg-dark-card border border-light-border dark:border-dark-border rounded-xl shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1;
+  }
+
+  .nav-link {
+    @apply text-light-textSecondary dark:text-dark-textSecondary hover:text-light-text dark:hover:text-dark-text transition-colors duration-200;
+  }
+
+  .section-bg {
+    @apply bg-light-surface dark:bg-dark-surface;
+  }
+
+  .text-muted {
+    @apply text-light-textSecondary dark:text-dark-textSecondary;
+  }
+}

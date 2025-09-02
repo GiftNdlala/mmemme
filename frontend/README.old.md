@@ -1,0 +1,1 @@
+MMEMME Frontend\n\nThis is a placeholder for the React app.\n\nSuggested next steps:\n- Initialize with Vite or Create React App\n- Configure CORS to talk to Django at http://localhost:8000\n- Add .env for API base URL

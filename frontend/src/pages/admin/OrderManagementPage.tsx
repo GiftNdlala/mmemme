@@ -8,7 +8,7 @@ import {
 } from '@heroicons/react/outline';
 import OrderDetailModal from '../../components/admin/OrderDetailModal';
 import SideNav from '../../components/admin/SideNav';
-import { ordersApi } from '../../services/mockApi';
+import { ordersApi } from '../../services';
 import { MockOrder as Order } from '../../types/mockData';
 
 const OrderManagementPage: React.FC = () => {

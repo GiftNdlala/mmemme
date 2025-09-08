@@ -9,8 +9,9 @@ import {
 } from '@heroicons/react/outline';
 import TransactionDetailModal from '../../components/admin/TransactionDetailModal';
 import SideNav from '../../components/admin/SideNav';
-import { transactionsApi } from '../../services/mockApi';
+import { transactionsApi } from '../../services';
 import { MockTransaction as Transaction } from '../../types/mockData';
+// When using real API, you may want to define a real Transaction type.
 
 const TransactionsPage: React.FC = () => {
   const [transactions, setTransactions] = useState<Transaction[]>([]);

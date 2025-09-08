@@ -9,7 +9,7 @@ import {
 import CategoryModal from '../../components/admin/CategoryModal';
 import ProductModal from '../../components/admin/ProductModal';
 import SideNav from '../../components/admin/SideNav';
-import { categoriesApi, productsApi } from '../../services/mockApi';
+import { categoriesApi, productsApi } from '../../services';
 import { MockCategory as Category, MockProduct as Product } from '../../types/mockData';
 
 // Import the ProductModal's Product interface

@@ -1,0 +1,8 @@
+<!doctype html>
+<html>
+  <body>
+    <h1>Invoice {{ invoice.number }}</h1>
+    <p>Order: {{ invoice.order.order_number }}</p>
+    <p>Amount: {{ invoice.total_amount }} {{ invoice.order.currency }}</p>
+  </body>
+</html>

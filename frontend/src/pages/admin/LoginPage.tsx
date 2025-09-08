@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useTheme } from '../../contexts/ThemeContext';
 import { useAuth } from '../../contexts/MockAuthContext';
+// TODO: swap to real auth context later which calls backend
 import { EyeIcon, EyeOffIcon, LockClosedIcon, UserIcon } from '@heroicons/react/outline';
 import { useNavigate } from 'react-router-dom';
 import logoLight from '../../assets/branding/main-logo-full-light.png';

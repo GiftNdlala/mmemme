@@ -1,6 +1,8 @@
 import React from 'react';
 import { Navigate } from 'react-router-dom';
 import { useAuth } from '../contexts/MockAuthContext';
+import { USE_REAL_API } from '../services/api';
+import { useRealAuth } from '../contexts/AuthContext';
 
 interface ProtectedRouteProps {
   children: React.ReactNode;
@@ -13,7 +15,7 @@ export const ProtectedRoute: React.FC<ProtectedRouteProps> = ({
   requireAdmin = false,
   fallbackPath = '/admin/login'
 }) => {
-  const { user, isLoading } = useAuth();
+  const { user, isLoading } = USE_REAL_API ? useRealAuth() : useAuth();
 
   // Show loading spinner while checking authentication
   if (isLoading) {
